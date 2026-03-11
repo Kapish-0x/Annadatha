@@ -1,0 +1,4 @@
+0 Aphids
+1 Caterpillars
+2 Whiteflies
+3 Healthy Leaf
