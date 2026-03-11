@@ -11,7 +11,7 @@ Annadatha is a comprehensive mobile application designed to empower farmers with
 ## 🛠️ Tech Stack
 * **Framework:** Flutter (Dart)
 * **Backend:** Supabase
-* **Machine Learning:** TensorFlow Lite (TFLite)
+* **Machine Learning:** TensorFlow Lite (TFLite) , Python
 * **Payments:** Razorpay Integration
 
 ## 📦 Getting Started
