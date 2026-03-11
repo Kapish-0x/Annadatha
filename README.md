@@ -1,16 +1,24 @@
-# Annadatha
+# Annadatha: Farmer Support System 🌾
 
-A new Flutter project.
+Annadatha is a comprehensive mobile application designed to empower farmers with modern technology. It bridges the gap between agricultural needs and digital solutions.
 
-## Getting Started
+## 🚀 Key Features
+* **Leaf Disease Detection:** Advanced ML model powered by TFLite for real-time plant health analysis.
+* **Multi-Language Support:** Localized for Hindi, Telugu, Tamil, Marathi, and English to ensure accessibility.
+* **Smart Marketplace:** Seamless integration for buying and selling agricultural products.
+* **Secure Backend:** Built on a robust Supabase architecture.
 
-This project is a starting point for a Flutter application.
+## 🛠️ Tech Stack
+* **Framework:** Flutter (Dart)
+* **Backend:** Supabase
+* **Machine Learning:** TensorFlow Lite (TFLite)
+* **Payments:** Razorpay Integration
 
-A few resources to get you started if this is your first Flutter project:
+## 📦 Getting Started
+1. Clone this repository.
+2. Run `flutter pub get` to install dependencies.
+3. Configure your Supabase project credentials in a `.env` file (not included).
+4. Run the app using `flutter run`.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+*Developed with focus on accessibility and performance.*
